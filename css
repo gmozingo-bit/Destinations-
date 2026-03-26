@@ -2271,10 +2271,10 @@ body * {
   .mi-services-grid,
   .mi-airport-grid { grid-template-columns: 1fr; }
   .mi-aircraft-grid { gap: 1px; }
-  .mi-intro-badge { right: 0; bottom: 0; }
+  .mi-intro-badge { display: none !important; }
   .mi-section-dark,
   .mi-section-light { padding: 60px 6vw; }
-  .mi-intro-img img { height: 280px !important; object-fit: cover; }
+  .mi-intro-img img { height: auto !important; max-height: none !important; object-fit: unset !important; }
   .mi-intro-img { margin-bottom: 24px; }
 }
 
